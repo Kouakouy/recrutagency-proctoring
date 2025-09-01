@@ -1,0 +1,704 @@
+2025-08-29 06:18:59,208 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-29 06:18:59,210 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-29 06:18:59,263 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.168:5000
+2025-08-29 06:18:59,265 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-29 06:20:04,444 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:20:04] "[33mGET /?utm_source=chatgpt.com HTTP/1.1[0m" 404 -
+2025-08-29 06:20:06,376 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:20:06] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-29 06:20:31,887 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:20:31] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-29 06:22:11,178 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:22:11] "GET /health HTTP/1.1" 200 -
+2025-08-29 06:22:22,794 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:22:22] "GET /health HTTP/1.1" 200 -
+2025-08-29 06:23:04,827 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:23:04] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-29 06:25:05,766 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:25:05] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-29 06:25:07,721 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 06:25:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-30 07:57:05,777 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-30 07:57:05,785 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-30 07:57:05,982 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.11:5000
+2025-08-30 07:57:05,983 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-30 07:58:14,248 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 07:58:14] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-30 07:59:40,231 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 07:59:40] "GET /health HTTP/1.1" 200 -
+2025-08-30 08:01:19,978 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 08:01:19] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-30 08:03:18,355 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 08:03:18] "GET /health HTTP/1.1" 200 -
+2025-08-30 08:11:05,165 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-30 08:11:05,170 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-30 08:11:05,268 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.20.10.11:5000
+2025-08-30 08:11:05,271 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-30 21:34:26,567 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-30 21:34:26,570 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-30 21:34:26,650 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.168:5000
+2025-08-30 21:34:26,650 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-30 21:34:36,961 - werkzeug - ERROR - 192.168.1.168 - - [30/Aug/2025 21:34:36] code 400, message Bad request version ('J0\x7f_4"q@\x057¡Ï¬KH\x11W')
+2025-08-30 21:34:36,987 - werkzeug - INFO - 192.168.1.168 - - [30/Aug/2025 21:34:36] "[31m[1m\x16\x03\x01\x06À\x01\x00\x06¼\x03\x03QÀÏOFÍÉàBp\x88\x1ex\x05]\x13²xVl \x83%å«E·\x8d\x1dÊã| õáb2ÍfAr\x1b\x92Å\x11è\x7fÍ\x81åð\x0fu\x199=\x0b¤©¨ú\x9a/öà\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Sªª\x00\x00\x00\x0b\x00\x02\x01\x00\x00+\x00\x07\x06ÊÊ\x03\x04\x03\x03\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01DÍ\x00\x05\x00\x03\x02h2\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x1b\x00\x03\x02\x00\x02þ\x0d\x00Ú\x00\x00\x01\x00\x01@\x00 ;\x02»à,Ëä?|È\x1d\x19ØøêßÝé#\x9b\x06\x9aõÆÊ«LNÊ¥\x81|\x00°*Iè2p\x08Q\x1e\x86Ï\x09ç\x8d¥\x9d\x03\x7f\x12f4O\x0e\x16÷þW\x97\x1fp\x11~{\x9dC9|ù¥ôA\x04\x96JV\x0bR\x92R\x88Ó´ÙÝ\x17óO2þy2\x1dí\x1càÜ0¾ñÞÈmåûy\x80øA\x90ÆSu\x96US\x15¿c»\x81¸PðXm­u\x8c{xQß\x85 å4PIf\x8890QZ9\x9fl`\x9fËÆ\x04V|Ãtâ¡T±ÁË­6ÉÑÈâû\x8b7x\x7f·ýhó>ø:Ç¯åG6ùs\x8bõÛ¡¿âþ,{dÑF\x99\x1c\x84dÇü\x88V\x00-\x00\x02\x01\x01\x003\x04ï\x04ízz\x00\x01\x00\x11ì\x04ÀùZ.ð\x83\x1a³U\x12ð¥gìâ¥\x82\x0c]\x8fÐ\x90§(H8Z\x99«\\.Àã\x0f¡×§Òª@ÄË¨Þ\\\x03)\x15Â\x9c\x89ÌØ\x92º]Ö\x14\x8b\x99\x03ÿs:í8>f\x0b®!¨§\x98\x13Ç\x03¶x\x93õÄÐZ\x85OE\x04J´\x94ÍÅ\x89Ç\x1a%¿UÇS\x97Ê\x9aÈ­Õr\x85J0\x7f_4"q@\x057¡Ï¬KH\x11W[0m" 400 -
+2025-08-30 21:34:36,999 - werkzeug - ERROR - 192.168.1.168 - - [30/Aug/2025 21:34:36] code 400, message Bad request version ('L')
+2025-08-30 21:34:37,002 - werkzeug - INFO - 192.168.1.168 - - [30/Aug/2025 21:34:37] "[31m[1m\x16\x03\x01\x06 \x01\x00\x06\x9c\x03\x03?\x18\x83çuKÉÒst\x8ap\x87Pqr×ù¼Âü\x125\x8c¨Õ¡Ù4\\V\x89 $\x8fVæ\x0coC°ýUw­¹wjzZkËÝíjÐ\x9cÎ2^ô¯)\x1a#\x00 êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x063ÚÚ\x00\x00\x003\x04ï\x04í::\x00\x01\x00\x11ì\x04ÀÐ\x05¬¿\x87\\«rª#± -º_\x16¡\x93,\x14\x03\x7fã-gÆKºU\x1b\x09Â~»\x18\x8aù\x8b{S{¾\x1e{¯÷¦¤°t¨r\x172B\x94\x9a«ÙaÆ«\x82\x09L[0m" 400 -
+2025-08-30 21:34:39,764 - werkzeug - INFO - 192.168.1.168 - - [30/Aug/2025 21:34:39] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-30 21:34:41,337 - werkzeug - INFO - 192.168.1.168 - - [30/Aug/2025 21:34:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-30 21:36:12,898 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:36:12] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:38:40,864 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:38:40] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:41:18,023 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:18] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:41:28,070 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:28] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:41:28,311 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:28] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:41:37,705 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:37] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:41:38,018 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:38] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:41:47,704 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:47] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:41:48,025 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:48] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:41:57,703 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:57] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:41:58,017 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:41:58] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:42:07,723 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:07] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:42:08,035 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:08] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:42:18,157 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:18] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:42:18,470 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:18] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:42:28,169 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:28] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:42:28,480 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:28] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:42:38,154 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:38] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:42:38,475 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:38] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:42:48,160 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:48] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:42:48,505 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:48] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:42:58,148 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:58] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:42:58,466 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:42:58] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:43:08,171 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:08] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:43:08,483 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:08] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:43:13,134 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:13] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:43:18,220 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:18] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:43:18,538 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:18] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:43:25,531 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:43:26,098 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:43:26,103 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:26] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:43:28,151 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:28] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:43:28,469 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:28] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:43:38,456 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:38] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:43:38,732 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:38] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:43:48,457 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:48] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:43:48,787 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:48] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:43:58,483 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:58] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:43:58,738 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:43:58] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:44:07,721 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:07] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:44:08,037 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:08] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:44:17,734 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:17] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:44:18,072 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:18] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:44:27,734 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:27] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:44:28,055 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:28] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:44:37,501 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:37] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:44:37,783 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:44:37,851 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:44:37,862 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:37] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:44:38,493 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:38] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:44:38,745 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:38] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:44:48,455 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:48] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:44:48,706 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:48] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:44:58,449 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:58] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:44:58,715 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:44:58] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:45:08,463 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:08] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:45:08,730 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:08] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:45:18,461 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:18] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:45:18,715 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:18] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:45:28,458 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:28] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:45:28,725 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:28] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:45:38,472 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:38] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:45:38,726 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:38] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:45:47,716 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:47] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:45:48,038 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:48] "[31m[1mPOST /analyze/image HTTP/1.1[0m" 400 -
+2025-08-30 21:45:52,946 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:45:52] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:46:03,277 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:03] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:03,532 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:46:03,598 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:46:03,603 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:46:03,603 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:03] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:46:13,281 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:13] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:13,549 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:46:13,610 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:46:13,611 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:13] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:23,275 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:23] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:23,544 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:46:23,617 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:46:23,618 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:46:23,619 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:23] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:46:33,272 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:33] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:33,548 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:46:33,621 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:46:33,622 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:33] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:43,277 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:43] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:43,520 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:46:43,578 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:46:43,579 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:46:43,579 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:43] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:46:53,268 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:53] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:46:53,533 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:46:53,586 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:46:53,587 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:46:53] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:03,273 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:03] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:03,533 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:47:03,576 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:47:03,577 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:47:03,577 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:03] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:47:13,262 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:13] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:13,514 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:47:13,601 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:47:13,602 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:47:13,603 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:13] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:47:23,285 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:23] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:23,546 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:47:23,718 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:47:23,723 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:47:23,732 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:23] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:47:33,465 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:33] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:33,709 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:47:33,732 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:47:33,732 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:47:33,733 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:33] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:47:43,459 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:43] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:43,724 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:47:43,747 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:47:43,748 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:43] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:45,877 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:45] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:47:56,454 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:56] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:47:56,706 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:47:56,729 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:47:56,729 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:47:56,730 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:47:56] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:48:06,448 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:06] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:06,698 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:48:06,715 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:48:06,716 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:06] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:16,484 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:16] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:16,744 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:48:16,781 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:48:16,784 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:16] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:26,443 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:26] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:26,711 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:48:26,741 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:48:26,743 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:26] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:36,455 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:36] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:36,706 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:48:36,722 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:48:36,723 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:36] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:46,459 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:46] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:46,709 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:48:46,726 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:48:46,727 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:46] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:48,233 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:48] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:48:58,564 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:58] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:48:58,827 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:48:58,901 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:48:58,902 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:48:58] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:49:08,251 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:08] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:49:08,573 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:49:08,613 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:49:08,614 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:08] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:49:18,250 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:18] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:49:18,571 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:49:18,627 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:49:18,628 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:18] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:49:28,277 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:28] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:49:28,594 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:49:28,672 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:49:28,672 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:49:28,673 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:28] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:49:39,451 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:39] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:49:39,713 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:49:39,741 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:49:39,741 - __main__ - ERROR - Erreur lors de l'analyse d'image: Object of type int32 is not JSON serializable
+2025-08-30 21:49:39,743 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:49:39] "[35m[1mPOST /analyze/image HTTP/1.1[0m" 500 -
+2025-08-30 21:52:12,122 - app - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-30 21:53:09,827 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-30 21:53:09,833 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-30 21:53:09,932 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.168:5000
+2025-08-30 21:53:09,932 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-30 21:53:09,959 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:09] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:10,204 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:53:10,433 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:53:10,434 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:10] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:12,237 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:12] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:53:22,582 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:22] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:22,846 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:53:22,918 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:53:22,919 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:22] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:32,644 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:32] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:32,911 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:53:33,006 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:53:33,007 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:33] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:42,559 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:42] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:42,827 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:53:42,857 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:53:42,858 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:42] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:52,569 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:52] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:53:52,819 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:53:52,862 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:53:52,862 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:53:52] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:02,561 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:02] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:02,826 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:54:02,857 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:54:02,858 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:02] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:12,566 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:12] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:12,816 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:54:12,852 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:54:12,853 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:12] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:22,572 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:22] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:22,837 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:54:22,887 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:54:22,887 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:22] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:32,560 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:32] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:32,823 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:54:32,879 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:54:32,881 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:32] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:42,565 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:42] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:42,837 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:54:42,920 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:54:42,921 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:42] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:52,563 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:52] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:54:52,827 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:54:52,862 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:54:52,862 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:54:52] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:02,567 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:02] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:02,817 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:55:02,860 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:55:02,860 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:02] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:12,561 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:12] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:12,822 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:55:12,859 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:55:12,860 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:12] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:14,259 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:14] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:55:23,911 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:23] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:24,230 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:55:24,270 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:55:24,271 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:24] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:33,899 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:33] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:34,221 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:55:34,273 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:55:34,274 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:34] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:43,893 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:43] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:44,212 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:55:44,264 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:55:44,265 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:44] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:47,317 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:47] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:55:57,634 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:57] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:55:57,891 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:55:57,948 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:55:57,950 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:55:57] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:07,643 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:07] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:07,894 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:56:07,949 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:56:07,950 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:07] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:17,639 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:17] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:17,898 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:56:17,974 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:56:17,977 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:17] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:27,641 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:27] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:27,910 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:56:27,983 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:56:27,984 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:27] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:37,628 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:37] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:37,893 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:56:37,961 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:56:37,962 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:37] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:47,640 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:47] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:47,899 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:56:47,934 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:56:47,941 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:47] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:57,337 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:57] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:56:57,659 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:56:57,738 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:56:57,743 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:56:57] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:07,647 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:07] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:07,896 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:57:07,939 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:57:07,941 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:07] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:17,654 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:17] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:17,901 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:57:17,948 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:57:17,949 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:17] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:27,322 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:27] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:27,672 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:57:27,731 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:57:27,732 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:27] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:37,634 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:37] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:37,901 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:57:37,941 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:57:37,942 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:37] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:47,633 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:47] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:47,892 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:57:47,949 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:57:47,950 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:47] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:57:50,012 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:57:50] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:58:00,039 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:00] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:00,302 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:58:00,394 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:58:00,395 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:00] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:10,474 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:10] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:10,717 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:58:10,747 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:58:10,748 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:10] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:20,037 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:20] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:20,303 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:58:20,344 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:58:20,346 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:20] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:29,716 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:29] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:30,022 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:58:30,068 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:58:30,069 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:30] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:40,060 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:40] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:40,316 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:58:40,401 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:58:40,402 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:40] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:50,094 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-30 21:58:50,097 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-30 21:58:50,145 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.168:5000
+2025-08-30 21:58:50,146 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-30 21:58:50,464 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:50] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:50,708 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:58:50,740 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:58:50,743 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:50] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:58:53,523 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:58:53] "GET /health HTTP/1.1" 200 -
+2025-08-30 21:59:04,472 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:04] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:04,720 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:59:04,740 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:59:04,742 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:04] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:14,147 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:14] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:14,462 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:59:14,480 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:59:14,481 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:14] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:24,145 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:24] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:24,466 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:59:24,495 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:59:24,497 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:24] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:33,554 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:33] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:33,874 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:59:33,934 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:59:33,935 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:33] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:44,476 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:44] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:44,739 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:59:44,755 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 21:59:44,756 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:44] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:54,168 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:54] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 21:59:54,487 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 21:59:54,513 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 21:59:54,514 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 21:59:54] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:04,162 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:04] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:04,476 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:00:04,498 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:00:04,499 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:04] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:05,522 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:05] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:00:16,463 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:16] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:16,716 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:00:16,738 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:00:16,739 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:16] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:26,443 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:26] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:26,713 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:00:26,731 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:00:26,732 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:26] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:36,473 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:36] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:36,743 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:00:36,779 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:00:36,783 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:36] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:46,479 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:46] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:46,738 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:00:46,752 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:00:46,754 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:46] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:56,463 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:56] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:00:56,726 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:00:56,760 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:00:56,761 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:00:56] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:06,456 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:06] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:06,705 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:01:06,724 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:01:06,725 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:06] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:09,231 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:09] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:01:20,485 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:20] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:20,748 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:01:20,768 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:01:20,769 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:20] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:29,560 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:29] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:29,818 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:01:29,870 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:01:29,871 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:29] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:40,477 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:40] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:40,745 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:01:40,787 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:01:40,788 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:40] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:50,459 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:50] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:01:50,724 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:01:50,747 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:01:50,747 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:01:50] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:00,451 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:00] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:00,711 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:02:00,729 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:02:00,730 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:00] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:10,466 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:10] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:10,732 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:02:10,752 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:02:10,753 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:10] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:20,156 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:20] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:20,481 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:02:20,497 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:02:20,498 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:20] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:21,915 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:21] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:02:32,464 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:32] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:32,712 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:02:32,748 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:02:32,750 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:32] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:42,478 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:42] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:42,729 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:02:42,750 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:02:42,751 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:42] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:52,453 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:52] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:02:52,707 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:02:52,767 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:02:52,768 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:02:52] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:02,153 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:02] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:02,471 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:03:02,531 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:03:02,534 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:02] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:12,465 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:12] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:12,731 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:03:12,751 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:03:12,752 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:12] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:22,248 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:22] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:22,515 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:03:22,555 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:03:22,556 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:22] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:32,251 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:32] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:32,495 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:03:32,550 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:03:32,551 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:32] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:47,879 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:47] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:48,149 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:03:48,231 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:03:48,232 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:48] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:53,228 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:53] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:03:53,544 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:03:53,593 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:03:53,596 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:03:53] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:04:02,271 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:04:02] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:04:02,535 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:04:02,597 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:04:02,602 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:04:02] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:04:12,250 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:04:12] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:04:12,510 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:04:12,570 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:04:12,571 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:04:12] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:05:50,540 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:05:50] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:06:59,903 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-30 22:06:59,904 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-30 22:06:59,927 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.168:5000
+2025-08-30 22:06:59,927 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-30 22:07:10,227 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:07:10] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:07:12,238 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:07:12] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:07:39,801 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:07:39] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:08:09,819 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:08:09] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:08:10,062 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:08:10,291 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:08:10,292 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:08:10] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:08:39,794 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:08:39] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:08:40,063 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:08:40,149 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:08:40,150 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:08:40] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:09:14,189 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:09:14] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:09:14,455 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:09:14,529 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:09:14,531 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:09:14] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:19:57,742 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:19:57] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:20:09,864 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:20:09] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:20:10,118 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:20:10,147 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:20:10,151 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:20:10] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:21:51,296 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:21:51] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:22:21,255 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:22:21] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:22:21,515 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:22:21,594 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:22:21,594 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:22:21] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:22:56,158 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:22:56] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:22:56,404 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:22:56,437 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:22:56,438 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:22:56] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:23:00,313 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:23:00] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:23:30,736 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:23:30] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:23:30,979 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:23:31,035 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-30 22:23:31,039 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:23:31] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:23:36,092 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:23:36] "GET /health HTTP/1.1" 200 -
+2025-08-30 22:24:06,426 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:24:06] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:24:06,674 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:24:06,696 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:24:06,697 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:24:06] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:24:36,419 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:24:36] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:24:36,664 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:24:36,688 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:24:36,689 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:24:36] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:25:06,406 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:25:06] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:25:06,669 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:25:06,707 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:25:06,709 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:25:06] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:25:36,416 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:25:36] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:25:36,686 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:25:36,742 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:25:36,743 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:25:36] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:26:06,406 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:26:06] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:26:06,674 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-30 22:26:06,705 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-30 22:26:06,706 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:26:06] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-30 22:26:09,885 - werkzeug - INFO - 127.0.0.1 - - [30/Aug/2025 22:26:09] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:11:51,180 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-08-31 08:11:51,185 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-08-31 08:11:51,298 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.168:5000
+2025-08-31 08:11:51,299 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-31 08:13:37,535 - werkzeug - INFO - 192.168.1.168 - - [31/Aug/2025 08:13:37] "[33mGET / HTTP/1.1[0m" 404 -
+2025-08-31 08:13:41,899 - werkzeug - INFO - 192.168.1.168 - - [31/Aug/2025 08:13:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-31 08:13:49,101 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:13:49] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:14:18,827 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:14:18] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:14:19,140 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:14:19,352 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:14:19,353 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:14:19] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:14:48,809 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:14:48] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:14:49,115 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:14:49,169 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:14:49,177 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:14:49] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:14:52,512 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:14:52] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:15:20,819 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:15:20] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:15:50,531 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:15:50] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:15:50,851 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:15:50,912 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-08-31 08:15:50,912 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:15:50] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:16:20,531 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:16:20] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:16:20,841 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:16:20,898 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:16:20,899 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:16:20] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:16:40,124 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:16:40] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:17:10,442 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:17:10] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:17:10,713 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:17:10,763 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:17:10,765 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:17:10] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:17:40,129 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:17:40] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:17:40,435 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:17:40,467 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:17:40,468 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:17:40] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:17:43,820 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:17:43] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:18:14,154 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:18:14] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:18:14,394 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:18:14,429 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:18:14,430 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:18:14] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:18:43,841 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:18:43] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:18:44,150 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:18:44,197 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:18:44,198 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:18:44] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:20:21,235 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:20:21] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:20:33,973 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:20:33] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:20:49,370 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:20:49] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:21:19,064 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:21:19] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:21:19,386 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:21:19,435 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:21:19,437 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:21:19] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:21:49,058 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:21:49] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:21:49,373 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:21:49,403 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:21:49,404 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:21:49] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:21:53,067 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:21:53] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:22:23,385 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:22:23] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:22:23,641 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:22:23,683 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:22:23,685 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:22:23] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:22:53,074 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:22:53] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:22:53,438 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:22:53,542 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:22:53,545 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:22:53] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:22:56,690 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:22:56] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:23:27,023 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:23:27] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:23:27,275 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:23:27,322 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:23:27,323 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:23:27] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:23:56,703 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:23:56] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:23:57,021 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-08-31 08:23:57,115 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-08-31 08:23:57,117 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:23:57] "POST /analyze/image HTTP/1.1" 200 -
+2025-08-31 08:24:25,408 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:24:25] "GET /health HTTP/1.1" 200 -
+2025-08-31 08:34:27,971 - werkzeug - INFO - 127.0.0.1 - - [31/Aug/2025 08:34:27] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:00:40,573 - __main__ - WARNING - Modèle DNN non disponible, utilisation du cascade classifier
+2025-09-01 00:00:40,575 - __main__ - INFO - Démarrage du microservice de proctoring...
+2025-09-01 00:00:40,660 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.168:5000
+2025-09-01 00:00:40,661 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-01 00:13:08,613 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:13:08] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:13:38,310 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:13:38] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:13:38,637 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:13:38,879 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:13:38,880 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:13:38] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:15:59,378 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:15:59] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:16:29,053 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:16:29] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:16:29,362 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:16:29,404 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:16:29,407 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:16:29] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:17:14,158 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:17:14] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:17:35,012 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:17:35] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:18:04,740 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:18:04] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:18:05,060 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:18:05,119 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:18:05,122 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:18:05] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:18:34,726 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:18:34] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:18:35,047 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:18:35,074 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-09-01 00:18:35,075 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:18:35] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:18:38,936 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:18:38] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:19:09,249 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:19:09] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:19:09,514 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:19:09,548 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-09-01 00:19:09,549 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:19:09] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:19:38,952 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:19:38] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:19:39,261 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:19:39,297 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-09-01 00:19:39,298 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:19:39] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:19:42,842 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:19:42] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:20:13,179 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:20:13] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:20:13,421 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:20:13,449 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:20:13,450 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:20:13] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:20:42,855 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:20:42] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:20:43,161 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:20:43,179 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-09-01 00:20:43,180 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:20:43] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:20:46,497 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:20:46] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:21:16,818 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:21:16] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:21:17,071 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:21:17,093 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:21:17,096 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:21:17] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:21:46,518 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:21:46] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:21:46,838 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:21:46,870 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:21:46,871 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:21:46] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:22:16,514 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:22:16] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:22:16,821 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:22:16,848 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:22:16,849 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:22:16] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:22:55,568 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:22:55] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:25:37,024 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:25:37] "GET /health HTTP/1.1" 200 -
+2025-09-01 00:26:06,727 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:26:06] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:26:07,031 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:26:07,065 - __main__ - INFO - Analyse terminée pour la session unknown: 1 anomalies
+2025-09-01 00:26:07,066 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:26:07] "POST /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:26:36,737 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:26:36] "OPTIONS /analyze/image HTTP/1.1" 200 -
+2025-09-01 00:26:37,050 - __main__ - INFO - Analyse d'image pour la session unknown
+2025-09-01 00:26:37,095 - __main__ - INFO - Analyse terminée pour la session unknown: 0 anomalies
+2025-09-01 00:26:37,096 - werkzeug - INFO - 127.0.0.1 - - [01/Sep/2025 00:26:37] "POST /analyze/image HTTP/1.1" 200 -

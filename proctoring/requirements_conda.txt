@@ -1,0 +1,13 @@
+# Packages à installer via conda (scientifiques)
+# conda install -c conda-forge numpy scipy scikit-learn pillow
+
+# Packages à installer via pip (après conda)
+Flask==3.1.1
+Flask-CORS==6.0.1
+opencv-python==4.12.0.88
+librosa==0.11.0
+soundfile==0.13.1
+gunicorn==22.0.0
+
+# Note: numpy, scipy, scikit-learn, pillow sont installés via conda
+# pour éviter les problèmes de compilation sur Windows
